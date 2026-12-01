@@ -187,6 +187,12 @@ USE_WHEN: dict[str, str] = {
     "grim_reaper_knocking_door": "CASUAL MENACE, NEXT VICTIM: A bloody trail out of the last door, then a calm, polite knock on the next one — moving on to repeat something bad with total composure, like nothing just happened. E.g. calmly opening a new incident channel right after the last outage's retro. NOT for sitting inside ongoing chaos and denying it (this_is_fine) or a plan backfiring on its own author (grus_plan).",
     "c_mon_do_something": "SILENT ACCUSATORY POINTING: A crude, masked, deadpan figure stands off to the side pointing wordlessly at a specific action or event just offscreen — no argument, no dialogue, just damning silence. E.g. calling out a coworker who reopened the same bug three sprints in a row. NOT for two people arguing (woman_yelling_at_cat) and NOT for a generic shocked reaction (surprised_pikachu).",
 
+    # --- Trend pipeline additions ---
+    "bernie_sanders_once_again_asking": "PROGRESSIVE ZOOM-OUT REVEAL: A single subject shown in three escalating panels that start with a clear, in-focus close-up and end with them becoming a tiny, blurry, almost unrecognizable speck in the background, used to mock a situation that starts with high confidence and ends in total irrelevance or lost context. NOT for a simple two-step rephrase (tuxedo_winnie_the_pooh) or a four-step enlightenment ladder (expanding_brain), and NOT for a comparison of two distinct external versions of the same thing (buff_doge_vs_cheems).",
+    "bad_luck_brian": "MILDLY UNCOMFORTABLE SMILE: A forced, awkward grin at a situation that is slightly off or mildly disappointing, projecting 'I'm fine with this' while clearly not being okay with it. NOT for genuine happiness or excitement (chill_guy, leonardo_dicaprio_cheers) and NOT for a full-blown disaster denial (this_is_fine).",
+    "a_second_plane_has_just_hit": "WHISPERED CONFESSION: A secretive, intimate, or conspiratorial piece of information being passed directly into someone's ear while the recipient maintains a deadpan, unimpressed, or slightly disturbed expression. NOT for a loud public argument (woman_yelling_at_cat), a one-sided debate (change_my_mind), or a simple comparison (drake).",
+    "look_at_me": "SNEAKY ASK: A wide-eyed, intense stare directly at the viewer while a hand is held up in a subtle 'come closer' or 'whisper this' gesture, used to share a secret, a suspicious rumor, or a forbidden piece of information. NOT for general surprise (surprised_pikachu) or a calm, dismissive argument (woman_yelling_at_cat).",
+
 }
 
 
